@@ -44,3 +44,12 @@ git remote add heroku [heroku-repositry]
 ```
 
 以上でherokuにPUSH可能となる。
+
+### git commit 時のエディタを編集（オプション）
+
+デフォルトは nano。
+cloud9のエディタを使用したい場合は以下のコマンドをターミナルから入力。
+
+```
+git config --global core.editor 'c9 open --wait'
+```
