@@ -22,7 +22,25 @@
 
 ### 環境の構築
 
+cloud9のターミナルから以下のコマンドを入力。
+
 ```
 gem install bundler
 bundle install --path vendor/bundle
 ```
+
+### herokuの登録
+
+cloud9のターミナルから以下のコマンドを入力。
+
+```
+heroku login
+```
+
+メールアドレスとパスワード名を入力してログイン。
+
+```
+git remote add heroku [heroku-repositry]
+```
+
+以上でherokuにPUSH可能となる。
